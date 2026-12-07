@@ -1,32 +1,11 @@
 import type { Locale } from "@/lib/i18n";
+import type { ServicePageContent } from "./types";
 
 /**
  * Faqja e dedikuar «Avokat për prona dhe kadastër» (routeKey: "property").
  * Përmbajtja mbështetet te dy udhëzuesit e publikuar në blog
  * (translationKey: property-registration, buying-property-albania).
  */
-export type ServicePageContent = {
-  metaTitle: string;
-  metaDescription: string;
-  title: string;
-  subtitle: string;
-  intro: string[];
-  areasTitle: string;
-  areas: { title: string; text: string }[];
-  processTitle: string;
-  process: { title: string; text: string }[];
-  abroadTitle: string;
-  abroad: string[];
-  guidesTitle: string;
-  guides: { label: string; slug: string }[];
-  cta: { text: string; button: string };
-  faqTitle: string;
-  faq: { q: string; a: string }[];
-  /** Teksti i lidhjes nga faqja e përgjithshme e shërbimeve. */
-  linkLabel: string;
-  serviceType: string;
-};
-
 export const PROPERTY_PAGE: Record<Locale, ServicePageContent> = {
   sq: {
     metaTitle: "Avokat për prona dhe kadastër në Tiranë",

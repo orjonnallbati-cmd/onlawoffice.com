@@ -6,8 +6,11 @@ import CTABanner from "@/components/home/CTABanner";
 import { getDictionary } from "@/lib/dictionaries";
 import Link from "next/link";
 import { getLocalizedPath } from "@/lib/i18n";
-import type { Locale } from "@/lib/i18n";
+import type { Locale, RouteKey } from "@/lib/i18n";
+import type { ServicePageContent } from "@/content/services/types";
 import { PROPERTY_PAGE } from "@/content/services/property";
+import { PROCUREMENT_PAGE } from "@/content/services/procurement";
+import { DPO_PAGE } from "@/content/services/dpo";
 import { buildPageMetadata } from "@/lib/seo";
 import {
   ScaleIcon,
@@ -43,6 +46,16 @@ const ICONS: Record<string, React.ComponentType<React.SVGProps<SVGSVGElement>>> 
   kontrata: PencilSquareIcon,
 };
 
+/** Faqja e dedikuar e secilës fushë, kur ekziston. */
+const DEDICATED_PAGES: Record<
+  string,
+  { routeKey: RouteKey; content: Record<Locale, ServicePageContent> }
+> = {
+  civile: { routeKey: "property", content: PROPERTY_PAGE },
+  administrative: { routeKey: "procurement", content: PROCUREMENT_PAGE },
+  gdpr: { routeKey: "dpo", content: DPO_PAGE },
+};
+
 const SERVICE_IDS = ["civile", "tregtare", "administrative", "kushtetuese", "gdpr", "kontrata"] as const;
 
 export default async function SherbimePage({
@@ -69,6 +82,7 @@ export default async function SherbimePage({
           const Icon = ICONS[serviceId];
           const service = dict.services[serviceId];
           const isAlt = idx % 2 === 1;
+          const dedicated = DEDICATED_PAGES[serviceId];
           return (
             <section
               key={serviceId}
@@ -114,12 +128,12 @@ export default async function SherbimePage({
                       </li>
                     ))}
                   </ul>
-                  {serviceId === "civile" && (
+                  {dedicated && (
                     <Link
-                      href={getLocalizedPath(lang, "property")}
+                      href={getLocalizedPath(lang, dedicated.routeKey)}
                       className="inline-flex items-center gap-2 mt-8 text-navy font-medium border-b border-gold pb-1 hover:text-gold transition-colors"
                     >
-                      {PROPERTY_PAGE[lang].linkLabel}
+                      {dedicated.content[lang].linkLabel}
                       <span aria-hidden="true">→</span>
                     </Link>
                   )}

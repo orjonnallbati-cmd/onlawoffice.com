@@ -12,6 +12,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { key: "home", changeFrequency: "monthly", priority: 1 },
     { key: "services", changeFrequency: "monthly", priority: 0.9 },
     { key: "property", changeFrequency: "monthly", priority: 0.9 },
+    { key: "procurement", changeFrequency: "monthly", priority: 0.9 },
+    { key: "dpo", changeFrequency: "monthly", priority: 0.9 },
     { key: "about", changeFrequency: "monthly", priority: 0.8 },
     { key: "blog", changeFrequency: "weekly", priority: 0.8 },
     { key: "contact", changeFrequency: "yearly", priority: 0.7 },

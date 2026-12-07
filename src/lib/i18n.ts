@@ -22,6 +22,16 @@ export const ROUTE_SLUGS: Record<string, Record<Locale, string>> = {
     en: "property-lawyer-albania",
     it: "avvocato-immobiliare-albania",
   },
+  procurement: {
+    sq: "avokat-prokurime-publike",
+    en: "public-procurement-lawyer-albania",
+    it: "avvocato-appalti-pubblici-albania",
+  },
+  dpo: {
+    sq: "dpo-i-jashtem-shqiperi",
+    en: "external-dpo-albania",
+    it: "dpo-esterno-albania",
+  },
 };
 
 /** All known route keys */
