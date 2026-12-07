@@ -49,6 +49,7 @@ function pages(): string {
     out.push(`\n### ${LANG_NAME[l]}`);
     out.push(`- [Home](${SITE}${getLocalizedPath(l, "home")})`);
     out.push(`- [Services](${SITE}${getLocalizedPath(l, "services")})`);
+    out.push(`- [Property and cadastre lawyer](${SITE}${getLocalizedPath(l, "property")})`);
     out.push(`- [About / profile of Av. Orjon Nallbati](${SITE}${getLocalizedPath(l, "about")})`);
     out.push(`- [Blog](${SITE}${getLocalizedPath(l, "blog")})`);
     out.push(`- [Contact](${SITE}${getLocalizedPath(l, "contact")})`);

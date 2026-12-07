@@ -4,7 +4,10 @@ import Container from "@/components/ui/Container";
 import GoldDivider from "@/components/ui/GoldDivider";
 import CTABanner from "@/components/home/CTABanner";
 import { getDictionary } from "@/lib/dictionaries";
+import Link from "next/link";
+import { getLocalizedPath } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
+import { PROPERTY_PAGE } from "@/content/services/property";
 import { buildPageMetadata } from "@/lib/seo";
 import {
   ScaleIcon,
@@ -111,6 +114,15 @@ export default async function SherbimePage({
                       </li>
                     ))}
                   </ul>
+                  {serviceId === "civile" && (
+                    <Link
+                      href={getLocalizedPath(lang, "property")}
+                      className="inline-flex items-center gap-2 mt-8 text-navy font-medium border-b border-gold pb-1 hover:text-gold transition-colors"
+                    >
+                      {PROPERTY_PAGE[lang].linkLabel}
+                      <span aria-hidden="true">→</span>
+                    </Link>
+                  )}
                 </div>
               </Container>
             </section>

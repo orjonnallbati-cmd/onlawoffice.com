@@ -17,6 +17,11 @@ export const ROUTE_SLUGS: Record<string, Record<Locale, string>> = {
   contact:  { sq: "kontakt",    en: "contact",    it: "contatto"  },
   blog:     { sq: "blog",       en: "blog",       it: "blog"      },
   privacy:  { sq: "privatesia", en: "privacy",    it: "privacy"   },
+  property: {
+    sq: "avokat-prona-kadaster",
+    en: "property-lawyer-albania",
+    it: "avvocato-immobiliare-albania",
+  },
 };
 
 /** All known route keys */

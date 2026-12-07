@@ -13,11 +13,12 @@ function getEquivalentPath(pathname: string, currentLocale: Locale, targetLocale
   const withoutLocale = pathname.replace(new RegExp(`^/${currentLocale}(/|$)`), "/");
   const slug = withoutLocale.replace(/^\/+/, "").split("/")[0] || "";
 
-  // Find which route key matches the internal slug (Albanian slug = FS path)
+  // Find which route key matches the slug. usePathname() returns the URL the
+  // visitor sees, so on /it/servizi the slug is the Italian one, not the
+  // internal (sq) one: match the current locale first, then the internal slug.
   let routeKey: string | null = null;
   for (const [key, slugs] of Object.entries(ROUTE_SLUGS)) {
-    // Internal slugs match the default locale (sq)
-    if (slugs[DEFAULT_LOCALE] === slug) {
+    if (slugs[currentLocale] === slug || slugs[DEFAULT_LOCALE] === slug) {
       routeKey = key;
       break;
     }
