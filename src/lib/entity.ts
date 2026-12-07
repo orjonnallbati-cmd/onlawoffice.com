@@ -103,7 +103,7 @@ export function personJsonLd(lang: Locale) {
     nationality: { "@type": "Country", name: "Albania" },
     address: {
       "@type": "PostalAddress",
-      streetAddress: 'Blv. "Gjergj Fishta", Pall. TeknoProjekt, Kulla III, Ap. 9',
+      streetAddress: 'Blv. "Gjergj Fishta", Pall. TeknoProjekt, Kulla III, Shk. 1, Ap. 9',
       addressLocality: "Tiranë",
       postalCode: "1001",
       addressCountry: "AL",

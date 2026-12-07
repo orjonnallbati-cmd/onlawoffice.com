@@ -33,7 +33,7 @@ function header(): string {
 
 ## Contact
 
-- Address: Blv. "Gjergj Fishta", Pall. TeknoProjekt, Kulla III, Ap. 9, 1001 Tiranë, Albania
+- Address: Blv. "Gjergj Fishta", Pall. TeknoProjekt, Kulla III, Shk. 1, Ap. 9, 1001 Tiranë, Albania
 - Phone: +355 69 331 4640
 - Email: orjon.nallbati@onlawoffice.com
 - Hours: Monday–Friday 09:00–17:00

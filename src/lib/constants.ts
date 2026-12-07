@@ -5,7 +5,7 @@ export const OFFICE = {
   license: "Nr. 6656",
   nuis: "L41307017J",
   chamber: "Dhoma e Avokatisë Tiranë",
-  address: 'Blv. "Gjergj Fishta", Pall. TeknoProjekt, Kulla III, Ap. 9, Tiranë',
+  address: 'Blv. "Gjergj Fishta", Pall. TeknoProjekt, Kulla III, Shk. 1, Ap. 9, Tiranë',
   city: "Tiranë",
   phone: "+355 69 331 4640",
   email: "orjon.nallbati@onlawoffice.com",
