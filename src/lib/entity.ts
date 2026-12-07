@@ -16,7 +16,8 @@ export const PROFILES = {
   facebook: "https://www.facebook.com/orjon.nallbati",
   x: "https://x.com/orionnallbati",
   itaka7: "https://itaka7.com",
-  googleMaps: "https://maps.app.goo.gl/x4i5Z3txxadj7GGPA",
+  // Profili i menaxhuar në Google (CID i qëndrueshëm), jo skeda e vjetër e dyfishuar.
+  googleMaps: "https://maps.google.com/maps?cid=12055712923657429275",
 } as const;
 
 export const ITAKA7_ORG = {

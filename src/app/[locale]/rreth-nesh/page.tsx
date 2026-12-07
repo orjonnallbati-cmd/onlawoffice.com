@@ -61,7 +61,7 @@ export default async function RrethNeshPage({
     "@type": "ProfilePage",
     "@id": `${SITE}${getLocalizedPath(lang, "about")}#profile`,
     inLanguage: lang,
-    dateModified: "2026-10-27",
+    dateModified: "2026-10-27T15:50:29+01:00",
     mainEntity: personJsonLd(lang),
   };
 
